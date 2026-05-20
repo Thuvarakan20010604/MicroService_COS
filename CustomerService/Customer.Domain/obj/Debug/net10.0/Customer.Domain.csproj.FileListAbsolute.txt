@@ -1,0 +1,11 @@
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\bin\Debug\net10.0\Customer.Domain.deps.json
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\bin\Debug\net10.0\Customer.Domain.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\bin\Debug\net10.0\Customer.Domain.pdb
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\Customer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\Customer.Domain.AssemblyInfoInputs.cache
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\Customer.Domain.AssemblyInfo.cs
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\Customer.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\Customer.Domain.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\refint\Customer.Domain.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\Customer.Domain.pdb
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Domain\obj\Debug\net10.0\ref\Customer.Domain.dll

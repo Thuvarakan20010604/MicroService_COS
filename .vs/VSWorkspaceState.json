@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CustomerService",
+    "\\CustomerService\\Customer.API\\Controllers",
+    "\\CustomerService\\Customer.Infrastructure\\Repositories",
+    "\\OrderService",
+    "\\OrderService\\Order.Application",
+    "\\ProductService",
+    "\\Shared",
+    "\\Shared\\Shared.Contracts"
+  ],
+  "SelectedNode": "\\Shared",
+  "PreviewInSolutionExplorer": false
+}

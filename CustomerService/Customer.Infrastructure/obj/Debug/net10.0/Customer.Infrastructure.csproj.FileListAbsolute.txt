@@ -1,0 +1,17 @@
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\bin\Debug\net10.0\Customer.Infrastructure.deps.json
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\bin\Debug\net10.0\Customer.Infrastructure.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\bin\Debug\net10.0\Customer.Infrastructure.pdb
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.Infrastructure.AssemblyInfo.cs
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.Infrastructure.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\refint\Customer.Infrastructure.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.Infrastructure.pdb
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\ref\Customer.Infrastructure.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\bin\Debug\net10.0\Customer.Application.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\bin\Debug\net10.0\Customer.Domain.dll
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\bin\Debug\net10.0\Customer.Application.pdb
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\bin\Debug\net10.0\Customer.Domain.pdb
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\User\ProductOrderingMicroservices\CustomerService\Customer.Infrastructure\obj\Debug\net10.0\Customer.AF361249.Up2Date

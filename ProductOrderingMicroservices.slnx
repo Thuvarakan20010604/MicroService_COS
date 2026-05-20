@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/CustomerService/">
+    <Project Path="CustomerService/Customer.API/Customer.API.csproj" />
+    <Project Path="CustomerService/Customer.Application/Customer.Application.csproj" />
+    <Project Path="CustomerService/Customer.Domain/Customer.Domain.csproj" />
+    <Project Path="CustomerService/Customer.Infrastructure/Customer.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/OrderService/">
+    <Project Path="OrderService/Order.API/Order.API.csproj" />
+    <Project Path="OrderService/Order.Application/Order.Application.csproj" />
+    <Project Path="OrderService/Order.Domain/Order.Domain.csproj" />
+    <Project Path="OrderService/Order.Infrastructure/Order.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/ProductService/">
+    <Project Path="ProductService/Product.API/Product.API.csproj" />
+    <Project Path="ProductService/Product.Application/Product.Application.csproj" />
+    <Project Path="ProductService/Product.Domain/Product.Domain.csproj" />
+    <Project Path="ProductService/Product.Infrastructure/Product.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/Shared.Contracts/Shared.Contracts.csproj" />
+    <Project Path="Shared/Shared.Events/Shared.Events.csproj" />
+  </Folder>
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+</Solution>
